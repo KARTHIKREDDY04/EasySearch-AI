@@ -1,0 +1,124 @@
+2026-01-16 16:33:26 | INFO | app.main | Starting application...
+2026-01-16 16:33:31 | INFO | app.main | Startup completed ✅
+2026-01-16 16:36:24 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+registration+for+meeseva&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-16 16:36:27 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+registration+for+meeseva&rows=10 "HTTP/1.1 200 OK"
+2026-01-16 16:36:27 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+registration+for+meeseva&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-16 16:36:29 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+registration+for+meeseva&per_page=10 "HTTP/1.1 200 OK"
+2026-01-16 16:52:25 | INFO | app.main | Starting application...
+2026-01-16 16:52:30 | INFO | app.main | Startup completed ✅
+2026-01-17 00:40:56 | INFO | app.main | Starting application...
+2026-01-17 00:41:06 | INFO | app.main | Startup completed ✅
+2026-01-17 00:47:27 | INFO | app.main | Starting application...
+2026-01-17 00:47:32 | INFO | app.main | Startup completed ✅
+2026-01-17 02:47:27 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+deeep+learning&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-17 02:47:33 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+deeep+learning&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 02:47:33 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+deeep+learning&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 02:47:35 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+deeep+learning&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 03:52:36 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+quantum+computer&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-17 03:52:39 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+quantum+computer&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 03:52:40 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+quantum+computer&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 03:52:41 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+quantum+computer&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 03:53:08 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-17 03:53:12 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 03:53:12 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 03:53:14 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 12:29:34 | INFO | app.main | Starting application...
+2026-01-17 12:29:40 | INFO | app.main | Startup completed ✅
+2026-01-17 12:32:23 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+quantuam+computer&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-17 12:32:27 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+quantuam+computer&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 12:32:28 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+quantuam+computer&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 12:32:31 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+quantuam+computer&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 12:44:23 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-17 12:44:29 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 12:44:29 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 12:44:31 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Department+of+Computer+Science+and+Engineering+A+Technical+Seminar+Report+on+Quantum+Computing%3A+Future+of+Computation+Submitted+By+%3A+A.ROHITH+REDDY+22891A0501+Department+of+Computer+Science+and+Engineering+Vision+To+ignite+a+new+era+of+comput&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 12:45:56 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+analyatics+of+the+database&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-17 12:46:03 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+analyatics+of+the+database&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 12:46:03 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+analyatics+of+the+database&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 12:46:04 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+analyatics+of+the+database&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 12:46:29 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+analyatics+database&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-17 12:46:33 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+analyatics+database&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 12:46:33 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+analyatics+database&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 12:46:34 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+analyatics+database&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 12:48:24 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+The+exponential+growth+of+academic+literature+presents+a+significant+challenge+for+researchers+attempting+to+stay+current+with+state-of-the-art+developments.+Traditional+methods+of+literature+review+are+time-consuming+and+often+inefficient.+This+pape&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-17 12:48:30 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+The+exponential+growth+of+academic+literature+presents+a+significant+challenge+for+researchers+attempting+to+stay+current+with+state-of-the-art+developments.+Traditional+methods+of+literature+review+are+time-consuming+and+often+inefficient.+This+pape&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 12:48:30 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+The+exponential+growth+of+academic+literature+presents+a+significant+challenge+for+researchers+attempting+to+stay+current+with+state-of-the-art+developments.+Traditional+methods+of+literature+review+are+time-consuming+and+often+inefficient.+This+pape&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 12:48:31 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+The+exponential+growth+of+academic+literature+presents+a+significant+challenge+for+researchers+attempting+to+stay+current+with+state-of-the-art+developments.+Traditional+methods+of+literature+review+are+time-consuming+and+often+inefficient.+This+pape&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 20:36:25 | INFO | app.main | Starting application...
+2026-01-17 20:36:33 | INFO | app.main | Startup completed ✅
+2026-01-17 21:31:52 | INFO | app.main | Starting application...
+2026-01-17 21:32:02 | INFO | app.main | Startup completed ✅
+2026-01-17 21:35:15 | INFO | app.main | Starting application...
+2026-01-17 21:35:20 | INFO | app.main | Startup completed ✅
+2026-01-17 21:47:43 | INFO | app.main | Starting application...
+2026-01-17 21:47:49 | INFO | app.main | Startup completed ✅
+2026-01-17 21:54:26 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+health+care+in+delhi&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-17 21:54:33 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+health+care+in+delhi&rows=10 "HTTP/1.1 200 OK"
+2026-01-17 21:54:34 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+health+care+in+delhi&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-17 21:54:37 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+health+care+in+delhi&per_page=10 "HTTP/1.1 200 OK"
+2026-01-17 22:18:55 | INFO | app.main | Starting application...
+2026-01-17 22:19:01 | INFO | app.main | Startup completed ✅
+2026-01-17 22:32:57 | INFO | app.main | Starting application...
+2026-01-17 22:33:03 | INFO | app.main | Startup completed ✅
+2026-01-18 20:29:19 | INFO | app.main | Starting application...
+2026-01-18 20:29:25 | INFO | app.main | Startup completed ✅
+2026-01-18 20:34:16 | INFO | app.main | Starting application...
+2026-01-18 20:34:21 | INFO | app.main | Startup completed ✅
+2026-01-18 20:34:46 | INFO | app.main | Starting application...
+2026-01-18 20:34:50 | INFO | app.main | Startup completed ✅
+2026-01-18 20:46:08 | INFO | app.main | Starting application...
+2026-01-18 20:46:14 | INFO | app.main | Startup completed ✅
+2026-01-18 20:46:32 | INFO | app.main | Starting application...
+2026-01-18 20:46:37 | INFO | app.main | Startup completed ✅
+2026-01-18 20:47:23 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+quantuam+computing&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 20:47:24 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+quantuam+computing&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 20:47:24 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+quantuam+computing&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 20:47:26 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+quantuam+computing&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:03:35 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+Ats+friendly+resume+detection&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:03:37 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+Ats+friendly+resume+detection&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:03:37 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+Ats+friendly+resume+detection&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:03:39 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+Ats+friendly+resume+detection&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:06:36 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Edge+computing&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:06:42 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Edge+computing&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:06:43 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Edge+computing&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:06:44 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Edge+computing&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:08:59 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Artificial+intelligence&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:09:00 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Artificial+intelligence&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:09:00 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Artificial+intelligence&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:09:04 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Artificial+intelligence&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:09:26 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Artificial+intelligence&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-18 21:09:27 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Artificial+intelligence&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:09:27 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Artificial+intelligence&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:09:30 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Artificial+intelligence&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:10:15 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Philosophy&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:10:17 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Philosophy&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:10:17 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Philosophy&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:10:19 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Philosophy&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:10:23 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Philosophy&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:10:25 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Philosophy&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:10:25 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Philosophy&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:10:26 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Philosophy&per_page=10 "HTTP/1.1 200 OK"
+2026-01-18 21:11:19 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+Indian+history&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-18 21:11:21 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+Indian+history&rows=10 "HTTP/1.1 200 OK"
+2026-01-18 21:11:21 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+Indian+history&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-18 21:11:23 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+Indian+history&per_page=10 "HTTP/1.1 200 OK"
+2026-01-22 19:59:05 | INFO | app.main | Starting application...
+2026-01-22 19:59:14 | INFO | app.main | Startup completed ✅
+2026-01-22 20:03:34 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+elections+in+india&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-22 20:03:37 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+elections+in+india&rows=10 "HTTP/1.1 200 OK"
+2026-01-22 20:03:38 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+elections+in+india&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-22 20:03:40 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+elections+in+india&per_page=10 "HTTP/1.1 200 OK"
+2026-01-22 20:04:21 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_1+indian+elections&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 429 "
+2026-01-22 20:04:23 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_1+indian+elections&rows=10 "HTTP/1.1 200 OK"
+2026-01-22 20:04:25 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_1+indian+elections&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-22 20:04:25 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_1+indian+elections&per_page=10 "HTTP/1.1 200 OK"
+2026-01-22 20:05:11 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Department+of+Computer+Science+%26+Engineering+Software+Process+and+Project+Management+Year%3A+IV-I+AY%3A+2025-2026+QUESTION+BANK+Objective+Questions+UNIT+I+Choose+The+Correct+Answers+Capability+level+in+which+process+area+is+either&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-22 20:05:13 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Department+of+Computer+Science+%26+Engineering+Software+Process+and+Project+Management+Year%3A+IV-I+AY%3A+2025-2026+QUESTION+BANK+Objective+Questions+UNIT+I+Choose+The+Correct+Answers+Capability+level+in+which+process+area+is+either&rows=10 "HTTP/1.1 200 OK"
+2026-01-22 20:05:13 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Department+of+Computer+Science+%26+Engineering+Software+Process+and+Project+Management+Year%3A+IV-I+AY%3A+2025-2026+QUESTION+BANK+Objective+Questions+UNIT+I+Choose+The+Correct+Answers+Capability+level+in+which+process+area+is+either&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-22 20:05:17 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Department+of+Computer+Science+%26+Engineering+Software+Process+and+Project+Management+Year%3A+IV-I+AY%3A+2025-2026+QUESTION+BANK+Objective+Questions+UNIT+I+Choose+The+Correct+Answers+Capability+level+in+which+process+area+is+either&per_page=10 "HTTP/1.1 200 OK"
+2026-01-23 09:09:47 | INFO | app.main | Starting application...
+2026-01-23 09:09:55 | INFO | app.main | Startup completed ✅
+2026-01-23 09:44:40 | INFO | httpx | HTTP Request: GET https://api.semanticscholar.org/graph/v1/paper/search?query=class_2+Research+paper+recommendation&limit=10&fields=title%2Curl%2Cauthors%2Cyear%2Cvenue%2Cabstract "HTTP/1.1 200 OK"
+2026-01-23 09:44:42 | INFO | httpx | HTTP Request: GET https://api.crossref.org/works?query=class_2+Research+paper+recommendation&rows=10 "HTTP/1.1 200 OK"
+2026-01-23 09:44:42 | INFO | httpx | HTTP Request: GET http://export.arxiv.org/api/query?search_query=all%3Aclass_2+Research+paper+recommendation&start=0&max_results=10 "HTTP/1.1 301 Moved Permanently"
+2026-01-23 09:44:44 | INFO | httpx | HTTP Request: GET https://api.openalex.org/works?search=class_2+Research+paper+recommendation&per_page=10 "HTTP/1.1 200 OK"
